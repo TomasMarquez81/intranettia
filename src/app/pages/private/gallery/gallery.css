@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@700&display=swap');
+
+.construction-container {
+  max-width: 800px;
+  margin: 40px auto;
+  font-family: 'Courier New', Courier, monospace;
+  background-color: #fdf5e6;
+  border: 4px solid #333;
+  padding: 30px;
+  box-shadow: 10px 10px 0px rgba(0, 0, 0, 0.2);
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+}
+
+.tia-header {
+  border-bottom: 3px dashed #333;
+  padding-bottom: 20px;
+  margin-bottom: 30px;
+}
+
+.tia-logo {
+  font-size: 4rem;
+  font-weight: 900;
+  color: #d32f2f;
+  text-shadow: 4px 4px 0px #333;
+  margin: 0;
+  line-height: 1;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  letter-spacing: 5px;
+}
+
+.tia-header h2 {
+  font-size: 1.5rem;
+  color: #555;
+  text-transform: uppercase;
+  margin-top: 10px;
+  letter-spacing: 1px;
+}
+
+.warning-stamp {
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(-10deg);
+  font-size: 3rem;
+  color: rgba(245, 127, 23, 0.2);
+  font-weight: bold;
+  font-family: Impact, sans-serif;
+  border: 5px solid rgba(245, 127, 23, 0.2);
+  padding: 15px 45px;
+  border-radius: 10px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.construction-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.comic-frame {
+  background: white;
+  padding: 10px;
+  border: 2px solid #333;
+  box-shadow: 5px 5px 0px #ccc;
+  transform: rotate(2deg);
+  margin: 20px 0 40px 0;
+  display: inline-block;
+}
+
+.comic-img {
+  max-width: 100%;
+  height: auto;
+  max-height: 300px;
+  display: block;
+  border: 1px solid #333;
+  min-width: 250px;
+  min-height: 200px;
+  background-color: #eee;
+  /* El estilo placeholder si no encuentra la imagen */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.comic-img::before {
+  content: 'Pon aquí tu tebeo (assets/en-construccion.png)';
+  display: block;
+  font-size: 0.8rem;
+  color: #666;
+}
+
+.construction-message {
+  background-color: rgba(255, 255, 255, 0.8);
+  border: 2px solid #333;
+  padding: 20px;
+  border-left: 10px solid #fbc02d;
+  max-width: 600px;
+}
+
+.construction-message h3 {
+  margin-top: 0;
+  color: #d32f2f;
+}
+
+.handwritten-note {
+  font-family: 'Caveat', cursive;
+  font-size: 1.5rem;
+  color: #000080;
+  margin-top: 20px;
+  text-align: right;
+}

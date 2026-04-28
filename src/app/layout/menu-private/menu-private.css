@@ -1,0 +1,12 @@
+/* Cambiamos la tipografía y el color para que pegue con la T.I.A. */
+a.mat-mdc-button {
+  font-family: 'Courier New', Courier, monospace;
+  font-weight: bold;
+  color: #fdf5e6;
+  letter-spacing: 1px;
+}
+
+a.mat-mdc-button:hover {
+  background-color: #d32f2f; 
+  color: #fff;
+}
